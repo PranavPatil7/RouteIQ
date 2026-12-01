@@ -1,4 +1,4 @@
-# Route-Aware OSM Analysis for Autonomous Driving Applications
+# RouteIQ – AI Driven SD Mapping and Navigation Intelligence                       
 
 A Python workflow that builds drivable routes from OpenStreetMap data, extracts detailed road attributes, computes geometric and topological metrics, and transforms the results into structured outputs suitable for AV/CAV research and simulation.
 
@@ -395,6 +395,3 @@ At the top of `osm_route_analysis.py`:
 
 ---
 
-## License and Attribution
-
-The repository retains the original [MIT License](LICENSE), including the `Copyright (c) 2026 ava-share` notice. This preserves the copyright attribution associated with the existing code. Map data and basemap imagery are credited to OpenStreetMap contributors.
